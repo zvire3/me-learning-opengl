@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/LearnOpenGL.dir/main.cpp.o CMakeFiles/LearnOpenGL.dir/src/glad.c.o -o LearnOpenGL  -lglfw /usr/lib/x86_64-linux-gnu/libGL.so -ldl 

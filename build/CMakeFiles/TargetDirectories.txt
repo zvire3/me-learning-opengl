@@ -1,0 +1,3 @@
+/home/zvire3/Desktop/Programming/c-skola/Opengl/build/CMakeFiles/LearnOpenGL.dir
+/home/zvire3/Desktop/Programming/c-skola/Opengl/build/CMakeFiles/edit_cache.dir
+/home/zvire3/Desktop/Programming/c-skola/Opengl/build/CMakeFiles/rebuild_cache.dir
